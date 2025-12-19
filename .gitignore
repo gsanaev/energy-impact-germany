@@ -20,3 +20,4 @@ __pycache__/
 
 # Data (raw data should not be committed)
 data/raw/
+data/processed/
